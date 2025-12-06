@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop Pro 15",
+      "category": "Electronics",
+      "price": 15000000
+    },
+    {
+      "id": "2",
+      "name": "Mechanical Keyboard",
+      "category": "Accessories",
+      "price": 1200000
+    }
+  ]
+}
